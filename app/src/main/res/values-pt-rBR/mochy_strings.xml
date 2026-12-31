@@ -278,9 +278,7 @@
     <string name="crossfade_gapless">Desativar em álbuns sem intervalos</string>
     <string name="crossfade_gapless_desc">Não aplicar transição se o álbum tiver reprodução sem intervalos</string>
     <string name="crossfade_beta_title">Recurso beta</string>
-    <string name="crossfade_beta_message">A transição suave é um recurso novo e pode apresentar erros. Se encontrar algum problema, informe-o.
-
-Este recurso desativa a transferência direta de áudio devido a limitações técnicas.</string>
+    <string name="crossfade_beta_message">A transição suave é um recurso novo e pode apresentar erros. Se encontrar algum problema, relate-o.\n\nEste recurso desativa a transferência direta de áudio devido a limitações técnicas.</string>
     <!-- Romanization Settings -->
     <string name="lyrics_romanization_cyrillic">Cirílico</string>
     <string name="lyrics_romanize_title">Romanização</string>
@@ -551,8 +549,6 @@ do ano</string>
     <string name="widget_description">Widget de música com controles de reprodução</string>
     <string name="queue_widget_description">Reprodutor de música com prévia da fila</string>
     <string name="turntable_widget_description">Widget de música circular com controles de reprodução e curtida</string>
-    <string name="widget_music_player">Reprodutor de música</string>
-    <string name="widget_turntable">Vitrola</string>
     <!-- Player Client Settings -->
     <string name="player_client">Cliente do reprodutor</string>
     <string name="player_client_android_vr">Android VR</string>
@@ -1016,7 +1012,7 @@ acesso rápido</string>
     <string name="song_share_type_title">Tipo</string>
     <string name="song_share_type_subtitle">Selecione o tipo de plano de fundo</string>
     <string name="song_share_type_video">Vídeo</string>
-    <string name="song_share_type_video_hint">Seu próprio vídeo, o vídeo musical ou a capa animada</string>
+    <string name="song_share_type_video_hint">Capa fluida, vídeo do YouTube, seu próprio vídeo ou capa animada</string>
     <string name="song_share_type_still">Estático</string>
     <string name="song_share_type_still_hint">Uma imagem, as cores da música ou uma cor sólida</string>
     <string name="song_share_type_link">Copiar link</string>
@@ -1236,4 +1232,20 @@ acesso rápido</string>
     <string name="song_share_bg_youtube_failed">Não foi possível carregar esse vídeo. Tente outro.</string>
     <string name="ai_music_menu">Esta é uma música gerada por IA</string>
     <string name="ai_music_done">Vamos deixar %1$s fora das suas recomendações</string>
+
+    <string name="copy_mochy_playlist_link">Copiar link da playlist do Mochy</string>
+    <string name="copy_yt_playlist_link">Copiar link da playlist do YouTube</string>
+    <string name="mochy_playlist_link_copied">Link da playlist do Mochy copiado</string>
+    <string name="yt_playlist_link_copied">Link da playlist do YouTube copiado</string>
+    <string name="playlist_sharing_link">Criando link da playlist do Mochy…</string>
+    <string name="playlist_share_link_failed">Não foi possível criar o link da playlist do Mochy</string>
+    <string name="block_artist_menu">Bloquear %1$s</string>
+    <string name="block_artist_done">%1$s não vai mais aparecer nas suas recomendações</string>
+    <string name="blocked_artists_title">Artistas bloqueados</string>
+    <string name="blocked_artists_empty">Nenhum artista bloqueado</string>
+    <string name="blocked_artists_unblock">Desbloquear</string>
+
+    <string name="crossmix_engine_title">Mecanismo</string>
+    <string name="crossmix_engine_choose">Escolha um mecanismo</string>
+    <string name="crossmix_engine_mochy">Mochy</string>
 </resources>

@@ -70,4 +70,6 @@
     <string name="video_pick_next">Próximo</string>
     <string name="video_wrong">Vídeo errado?</string>
     <string name="video_find">Encontrar vídeo</string>
+
+    <string name="song_edit_lyrics_check">Verificar outras fontes</string>
 </resources>

@@ -3,7 +3,7 @@
     <!-- Stats screen -->
     <string name="rc_stats_done">Concluir</string>
     <string name="rc_stats_title">Estatísticas</string>
-    <string name="rc_stats_year_recap_link">"Retrospectiva de %1$d  &gt;"</string>
+    <string name="rc_stats_year_recap_link">"Retrospectiva de %1$d &gt;"</string>
     <string name="rc_stats_year_recap">Retrospectiva de %1$d</string>
     <string name="rc_stats_collapse_all">Recolher tudo</string>
     <string name="rc_stats_expand_all">Expandir tudo</string>
@@ -107,7 +107,7 @@
     <!-- Recap story -->
     <string name="rc_story_hey">oi, %1$s!</string>
     <string name="rc_story_journey_started">%1$s você começou sua jornada no Mochy em</string>
-    <string name="rc_story_journey_listening">e já passou um total de</string>
+    <string name="rc_story_journey_listening">e você ouviu música por um total de</string>
     <string name="rc_story_journey_bye">até mais, parceiro!</string>
     <string name="rc_story_month_is">%1$s é</string>
     <string name="rc_story_out_of_100" formatted="false">de 100%</string>
@@ -209,14 +209,26 @@
     <string name="rw_card_user_yearly">%1$s | Anual</string>
     <string name="rw_card_yearly">Anual</string>
     <string name="rw_card_minutes_listened">minutos ouvindo</string>
-    <string name="rw_card_top_songs">MÚSICAS MAIS OUVIDAS</string>
-    <string name="rw_card_top_artists">ARTISTAS MAIS OUVIDOS</string>
-    <string name="rw_card_top_albums">ÁLBUNS MAIS OUVIDOS</string>
+    <string name="rw_card_top_songs">MINHAS MÚSICAS MAIS OUVIDAS</string>
+    <string name="rw_card_top_artists">AMO ESTES ARTISTAS</string>
+    <string name="rw_card_top_albums">MEUS ÁLBUNS MAIS OUVIDOS</string>
     <string name="rw_card_brand">rewrap</string>
-    <string name="rw_card_share">Compartilhar</string>
-    <string name="rw_card_sharing">Compartilhando…</string>
+    <string name="rw_card_share">exportar e compartilhar</string>
+    <string name="rw_card_sharing">exportando…</string>
     <string name="rw_hero_title">Seu Rewrap\ndo ano chegou</string>
     <string name="rw_hero_share">Compartilhar</string>
     <string name="rw_outro_title">Até\no ano que vem</string>
     <string name="rw_outro_hint">mantenha pressionado para compartilhar\ne ver algumas surpresas!</string>
+
+    <string name="rw_card_times_listened">vezes ouvidas</string>
+    <string name="rw_card_greeting">oi, sou eu, %1$s!</string>
+    <string name="rw_card_greeting_anon">oi, sou eu!</string>
+    <string name="rw_card_minutes_sentence">minutos que %1$s ouviu\nmúsica este ano!</string>
+    <string name="rw_card_minutes_sentence_anon">minutos ouvindo música\neste ano!</string>
+    <string name="rw_card_times_sentence">vezes que %1$s ouviu\nmúsica este ano!</string>
+    <string name="rw_card_times_sentence_anon">vezes ouvindo música\neste ano!</string>
+    <string name="rw_card_and_also">e também</string>
+    <string name="rw_rotate_prompt">Gire o celular para ver o Rewrap</string>
+    <string name="rw_banner_title">Rewrap %1$s”</string>
+    <string name="rw_banner_subtitle">chegou!</string>
 </resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chylog_title">Chy’Logs</string>
+    <string name="chylog_app_info">Informações do app</string>
+    <string name="chylog_version">VERSÃO %1$s</string>
+    <string name="chylog_build">BUILD #%1$s</string>
+    <string name="chylog_release_date">DATA DE LANÇAMENTO %1$s</string>
+    <string name="chylog_device">Dispositivo</string>
+    <string name="chylog_model">MODELO %1$s</string>
+    <string name="chylog_android">ANDROID %1$s (SDK %2$d)</string>
+    <string name="chylog_next_launch">Próxima inicialização</string>
+    <string name="chylog_crash">FALHA</string>
+    <string name="chylog_playback">REPRODUÇÃO</string>
+    <string name="chylog_whole_app">APP INTEIRO</string>
+    <string name="chylog_one_launch">APENAS UMA INICIALIZAÇÃO</string>
+    <string name="chylog_on">ATIVADO</string>
+    <string name="chylog_off">DESATIVADO</string>
+    <string name="chylog_restart">REINICIAR MOCHY</string>
+    <string name="chylog_logs">Registros</string>
+    <string name="chylog_empty">NADA AINDA</string>
+    <string name="chylog_clear">LIMPAR TUDO</string>
+    <string name="chylog_preparing">PREPARANDO…</string>
+    <string name="chylog_kind_app">APP</string>
+    <string name="chylog_kind_crash">FALHA</string>
+    <string name="chylog_kind_native_crash">FALHA NATIVA</string>
+    <string name="chylog_kind_anr">ANR</string>
+    <string name="chylog_kind_low_memory">POUCA MEMÓRIA</string>
+    <string name="chylog_share_failed">Não foi possível compartilhar este log. Tente novamente.</string>
+    <string name="settings_section_logs">Logs</string>
+</resources>

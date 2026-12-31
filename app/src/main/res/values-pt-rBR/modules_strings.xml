@@ -14,20 +14,13 @@
     <string name="module_origin_web">De um link · v%1$s</string>
     <string name="module_origin_file">De um arquivo · v%1$s</string>
     <string name="modules_find_more">Encontrar mais fontes</string>
-    <string name="modules_third_party">Os módulos são criados por outras pessoas; por isso, relatos sobre módulos de terceiros serão ignorados. Quer criar o seu?</string>
-    <string name="modules_third_party_docs">Ver a documentação</string>
-    <string name="modules_looks">Módulos de aparência</string>
-    <string name="modules_looks_empty">Ainda não há nada aqui. Adicione um módulo.</string>
-    <string name="modules_sources">Módulos JS e de fontes</string>
-    <string name="modules_swipe_to_delete">Deslize para excluir ou mantenha um módulo pressionado para reordená-lo</string>
     <string name="modules_add_more">Adicionar um módulo</string>
-    <string name="module_version">v%1$s</string>
     <string name="module_remove_short">Remover</string>
     <string name="module_remove_title">Remover %1$s?</string>
     <string name="module_remove_body">As configurações e tudo o que você adicionou por meio dele também serão removidos. Você pode adicioná-lo novamente quando quiser.</string>
     <string name="modules_find_more_body">Um módulo é um serviço operado por outra pessoa. O Mochy solicita apenas músicas, letras ou uma aparência, e o módulo não pode acessar nenhuma outra parte do aplicativo.</string>
     <string name="modules_add_from_link">Adicionar por link</string>
-    <string name="modules_link_hint">https://… ou projeto do GitHub</string>
+    <string name="modules_link_hint">https://… ou projeto do GitHub. Cole vários, um por linha</string>
     <string name="modules_link_check">Verificar link</string>
     <string name="modules_link_checking">Verificando…</string>
     <string name="modules_link_not_a_link">Isso não parece ser um link. Ele deve começar com https://</string>
@@ -35,7 +28,7 @@
     <string name="modules_link_not_a_module">O link respondeu, mas não aponta para um módulo compatível com o Mochy.</string>
     <string name="modules_link_website">Esse endereço é de um site, não de um módulo. Se for um site Monochrome, adicione-o na página Monochrome, na seção Servidores.</string>
     <string name="modules_add_from_file">Adicionar por arquivo</string>
-    <string name="modules_add_from_file_body">Um módulo enviado por alguém como arquivo .zip. Um módulo de aparência funciona diretamente pelo arquivo, assim como um módulo que inclui seu próprio código. Outros módulos, que reproduzem músicas ou letras, precisam que o serviço esteja on-line.</string>
+    <string name="modules_add_from_file_body">Um módulo enviado por alguém como arquivo .zip ou .mochypck. Você pode escolher vários de uma vez. Um módulo de aparência funciona diretamente pelo arquivo, assim como um que inclui seu próprio código. Outros, que reproduzem músicas ou letras, precisam que o serviço esteja on-line.</string>
     <string name="modules_choose_zip">Escolher um .zip</string>
     <string name="modules_file_not_a_zip">Esse arquivo não é um módulo. O .zip de um módulo deve conter um arquivo manifest.json.</string>
     <string name="modules_file_needs_url">Este módulo reproduz músicas ou letras, mas o arquivo .zip não informa a origem. O manifest.json precisa conter uma \"url\" que aponte para o serviço.</string>
@@ -119,7 +112,6 @@
     <string name="quality_provider_footnote">Toque em YouTube Music para ativá-lo ou desativá-lo, ou em um módulo para abrir sua página. Arraste a alça para alterar a ordem: cada música será reproduzida pelo primeiro provedor ativado que a tiver. Módulos desativados não aparecem aqui.</string>
     <string name="quality_download_footnote">Define como as músicas baixadas do YouTube serão salvas daqui em diante. Os downloads já feitos não serão alterados.</string>
     <string name="quality_download_order">Ordem de download</string>
-    <string name="quality_download_order_youtube">Baixar o que os outros não conseguirem</string>
     <string name="quality_download_order_footnote">Cada download vem do primeiro provedor desta lista que tiver a música em um único arquivo completo. Transmissões divididas em partes ou que exigem licença serão ignoradas. O YouTube sempre aparece aqui para downloads, mesmo quando está desativado para reprodução.</string>
     <string name="module_check_items">Verificar %1$s</string>
     <string name="module_items_add">Adicionar de um arquivo ou link</string>
@@ -133,7 +125,7 @@
     <string name="module_items_nothing">Não há nada que o %1$s possa usar nesse arquivo.</string>
     <string name="module_items_broken">O conteúdo do arquivo está danificado e não pode ser executado. Peça uma cópia corrigida à pessoa que o criou.</string>
     <string name="module_items_too_big">O arquivo é grande demais para o %1$s processar.</string>
-    <string name="modules_file_not_signed">Este módulo executa código próprio, por isso precisa ser assinado com a mesma chave do seu Mochy. Esta cópia não foi assinada dessa forma. Obtenha a versão criada para sua compilação do Mochy.</string>
+    <string name="modules_file_not_signed">Este ZIP contém código não confiável. Revise o acesso a scripts em Configurações → Segurança e privacidade.</string>
     <string name="modules_code_broken">O código deste módulo não foi iniciado. Talvez tenha sido criado para outra versão do Mochy.</string>
     <string name="modules_github_no_release">Esse projeto do GitHub ainda não publicou uma versão. Peça à pessoa que o criou para publicar uma versão com o arquivo .zip do módulo anexado.</string>
     <string name="modules_github_no_module">A versão mais recente não contém um módulo. O Mochy procura um arquivo .zip com \"mochyymodule\" no nome, como glass.mochyymodule.zip.</string>
@@ -222,7 +214,7 @@
     <string name="module_store_categories">Categorias</string>
     <string name="module_store_search_by">Pesquisar por</string>
     <string name="module_store_must_have">Essenciais</string>
-    <string name="module_store_popular">Populares</string>
+    <string name="module_store_popular">Mais baixados</string>
     <string name="module_store_hi_res">Fonte hi-res</string>
     <string name="module_store_minigame">Minijogo</string>
     <string name="module_store_close_search">Fechar pesquisa</string>
@@ -232,7 +224,6 @@
     <string name="module_store_welcome_body">Olá, %1$s! Boas-vindas. Queremos melhorar o Mochy e facilitar seu uso, então criamos um espaço para encontrar módulos da comunidade. Há um detalhe: para usar a loja, você precisa participar do nosso Discord. Antes de continuar, leia os termos abaixo, inclusive quais dados da sua conta do Discord são acessados.</string>
     <string name="module_store_welcome_there">lá</string>
     <string name="module_store_terms_intro">Ao usar a loja de módulos, você concorda com os termos a seguir.</string>
-    <string name="module_store_terms">Dados acessados da sua conta do Discord\nAo entrar, a loja solicita ao Discord seu ID de usuário, nome e avatar, se você participa do Mochy\'s Bar e quais cargos tem lá. É só isso. Não vemos suas mensagens, conversas privadas, amigos, e-mail ou senha.\n\nO que é armazenado\nO servidor da loja mantém sua sessão do Discord para verificar a cada poucos minutos se você continua no servidor. Seu celular armazena apenas um código de sessão aleatório. Ao sair da loja pelo botão na parte inferior, esse código é descartado.\n\nParticipação no Mochy\'s Bar\nA loja é exclusiva para quem participa do Mochy\'s Bar. Se você sair do servidor ou for removido, perderá acesso à loja. Os módulos já adicionados continuarão funcionando.\n\nMódulos da comunidade\nOs módulos são feitos pela comunidade, não pelo Mochy. Adicione apenas módulos de sua confiança; o Mochy não se responsabiliza pelo que um módulo faz.\n\nMódulos pagos\nOs criadores vendem módulos pagos pelo Discord. Você poderá baixar um quando o Discord confirmar seu acesso.\n\nSomente versões oficiais\nA loja só funciona nas versões oficiais do Mochy. Forks e cópias modificadas não podem usá-la.\n\nAlterações\nEstes termos podem mudar. Se isso acontecer, pediremos que você os leia novamente antes da próxima visita.</string>
     <string name="module_store_next">Avançar</string>
     <string name="module_store_read_first">Leia até o final para continuar</string>
     <string name="module_store_fork_title">Você está usando um fork</string>
@@ -513,4 +504,160 @@
     <string name="module_chart_must_have_blurb">Os módulos que a equipe recomenda para todo mundo.</string>
     <string name="module_chart_hi_res_blurb">Fontes que reproduzem áudio sem perdas e em alta resolução.</string>
     <string name="module_chart_minigames_blurb">Joguinhos que funcionam dentro do Mochy.</string>
+
+    <string-array name="module_store_terms">
+        <item>O que coletamos da sua conta do Discord</item>
+        <item>Quando você entra, a loja pede ao Discord seu ID de usuário, nome, avatar, se você está no Mochy’s Bar e quais cargos você tem lá. Só isso. Nunca vemos suas mensagens, DMs, amigos, e-mail ou senha.</item>
+        <item>O que guardamos</item>
+        <item>O servidor da loja mantém seu login do Discord para verificar a cada poucos minutos se você ainda está no servidor. Seu celular guarda apenas um código de sessão aleatório. Sair na parte inferior da loja descarta essa sessão.</item>
+        <item>Permanecer no Mochy’s Bar</item>
+        <item>A loja é para membros do Mochy’s Bar. Se você sair do servidor ou for removido, perderá o acesso à loja. Os módulos que você já adicionou continuam funcionando.</item>
+        <item>Módulos da comunidade</item>
+        <item>Os módulos são feitos pela comunidade, não pelo Mochy. Adicione apenas módulos em que você confia; o Mochy não se responsabiliza pelo que um módulo faz.</item>
+        <item>Módulos pagos</item>
+        <item>Módulos pagos são vendidos pelos seus criadores no Discord. Você pode baixar um assim que o Discord confirmar que você tem acesso a ele.</item>
+        <item>Apenas builds oficiais</item>
+        <item>A loja funciona apenas em builds oficiais do Mochy. Forks e cópias modificadas não podem usá-la.</item>
+        <item>Alterações</item>
+        <item>Estes termos podem mudar. Se mudarem, pediremos sua confirmação antes da próxima visita.</item>
+    </string-array>
+    <string name="modules_add_new_title">Adicionar novo módulo</string>
+    <string name="modules_add_zip_tile">Adicionar módulo\nzip</string>
+    <string name="modules_add_link_tile">Adicionar por link</string>
+    <string name="modules_add_or">ou</string>
+    <string name="modules_go_back">voltar</string>
+    <string name="modules_rules_heading">Antes de adicionar um módulo</string>
+    <string name="modules_rule_1">1. Use o link HTTPS do desenvolvedor.</string>
+    <string name="modules_rule_2">2. O serviço precisa de um manifest.json compatível.</string>
+    <string name="modules_rule_3">3. Revise os sites e recursos solicitados.</string>
+    <string name="modules_rule_4">4. HTTP local requer permissão em Segurança e privacidade.</string>
+    <string name="modules_rule_5">5. Obtenha ajuda para configurar módulos</string>
+    <string name="modules_rules_footnote">Adicione apenas módulos de desenvolvedores em quem você confia.</string>
+    <string name="modules_blocked_title">Bloqueado</string>
+    <string name="modules_blocked_not_signed_body">Este ZIP contém código não assinado ou assinado com uma chave que o Mochy não reconhece.</string>
+    <string name="modules_blocked_http_body">Este módulo usa HTTP simples ou um endereço local, que está bloqueado nas configurações de Segurança e privacidade.</string>
+    <string name="modules_blocked_what_you_can_do">O que você pode fazer</string>
+    <string name="modules_blocked_as_user">Como usuário</string>
+    <string name="modules_blocked_contact_dev">Entre em contato com o desenvolvedor do módulo para atualizá-lo</string>
+    <string name="modules_blocked_contact_dev_named">Entre em contato com o desenvolvedor do módulo para atualizá-lo (%1$s)</string>
+    <string name="modules_blocked_as_dev">Como dev</string>
+    <string name="modules_blocked_dev_update">Por favor, atualize isto.</string>
+    <string name="modules_blocked_dev_url">https://mochy.dev</string>
+    <string name="web_check_title">Verificação rápida para %1$s</string>
+    <string name="web_check_body">Toque na caixa para que %1$s possa tocar</string>
+    <string name="page_label_top_picks">Escolhas para você</string>
+    <string name="page_label_made_for_you">Para você</string>
+    <string name="page_label_mixed_from_listening">Mixado com o que você ouve</string>
+    <string name="page_label_more_from">Mais de %1$s</string>
+    <string name="page_label_similar_to">Semelhantes a %1$s</string>
+    <string name="page_label_recommended_album">Álbum recomendado</string>
+    <string name="page_label_featured_playlist">Playlist em destaque</string>
+    <string name="page_label_recommended_artist">Artista recomendado</string>
+    <string name="page_label_top_pick">Principal escolha</string>
+    <string name="page_label_recently_played">Tocadas recentemente</string>
+    <string name="page_label_quick_picks">Escolhas rápidas</string>
+    <string name="page_label_moods">Climas e gêneros</string>
+    <string name="page_label_load_more">Carregar mais</string>
+    <string name="page_label_loading">Carregando…</string>
+    <string name="page_label_new_releases">Lançamentos</string>
+    <string name="page_label_new_release">Lançamento</string>
+    <string name="page_label_new_release_year">Lançamento · %1$s</string>
+    <string name="page_label_profile">Perfil e configurações</string>
+    <string name="page_search_online">On-line</string>
+    <string name="page_search_library">Biblioteca</string>
+    <string name="page_search_videos">Vídeos</string>
+    <string name="page_search_placeholder">Pesquisar músicas, artistas e álbuns</string>
+    <string name="page_search_library_hint">Pesquisar músicas, álbuns, artistas e playlists salvos</string>
+    <string name="page_search_no_library_matches">Nenhum resultado na sua biblioteca</string>
+    <string name="page_search_no_results">Nenhum resultado para “%1$s”</string>
+    <string name="page_search_nothing_here">Nada por aqui para esta pesquisa</string>
+    <string name="page_search_fill">Colocar na barra de pesquisa</string>
+    <string name="page_search_recent">Pesquisas recentes</string>
+    <string name="page_search_remove">Remover</string>
+    <string name="page_search_top_result">Melhor resultado</string>
+    <string name="page_search_song_by">Música · %1$s</string>
+    <string name="page_search_album_by">Álbum · %1$s</string>
+    <string name="page_search_playlist_by">Playlist · %1$s</string>
+    <string name="page_kind_artist">Artista</string>
+    <string name="page_kind_album">Álbum</string>
+    <string name="page_kind_playlist">Playlist</string>
+    <string name="page_detail_filter">Filtrar músicas</string>
+    <string name="page_text_more">Mais</string>
+    <string name="page_text_less">Menos</string>
+    <string name="page_artist_latest_release">Último lançamento</string>
+    <string name="page_artist_recent_release">Lançamento recente</string>
+    <string name="page_artist_about">Sobre %1$s</string>
+    <string name="page_artist_monthly_listeners">Ouvintes mensais</string>
+    <string name="page_artist_subscribers">Inscritos</string>
+    <string name="monochrome_support_title">Curtindo a música? Seus streams são fornecidos pelo Monochrome!</string>
+    <string name="monochrome_support_body">Vamos apoiar juntos! O Monochrome é gratuito, mas manter os servidores custa dinheiro, então que tal ajudar com uma doação? O site deles também é ótimo, confira!</string>
+    <string name="monochrome_support_donate">Doar para eles</string>
+    <string name="monochrome_support_visit">Visitar o site</string>
+    <string name="monochrome_support_open">Apoiar o Monochrome</string>
+    <string name="paste_token_title">Colar um token</string>
+    <string name="paste_token_hint">ABCD-EFGH</string>
+    <string name="paste_token_sign_in">Entrar</string>
+    <string name="paste_token_checking">Entrando…</string>
+    <string name="paste_token_wrong">Esse token não funcionou. Cada um funciona uma única vez, por 10 minutos. Entre novamente para gerar um novo.</string>
+    <string name="paste_token_too_many">Muitas tentativas. Aguarde um minuto e tente novamente.</string>
+    <string name="paste_token_offline">Não foi possível conectar à loja. Verifique sua conexão e tente novamente.</string>
+    <string name="paste_token_start_first">Toque em Login e conecte com o Discord primeiro; depois cole o código da página que abrir.</string>
+    <string name="module_store_title">Loja</string>
+    <string name="module_store_trending">Em alta</string>
+    <string name="module_store_favourited">Mais favoritados</string>
+    <string name="module_store_newest">Novidades da semana</string>
+    <string name="module_store_chart_in">%1$s em %2$s</string>
+    <string name="module_store_best_in">Melhores em %1$s</string>
+    <string name="module_store_kind_look">Temas</string>
+    <string name="module_store_kind_player">Temas do player</string>
+    <string name="module_store_kind_source">Fontes de provedores</string>
+    <string name="module_store_kind_other">Todo o resto</string>
+    <string name="module_chart_trending_blurb">Classificado pelos downloads desta semana. Veja o que a comunidade está curtindo.</string>
+    <string name="module_chart_favourited_blurb">O que as pessoas mais salvam com o coração.</string>
+    <string name="module_chart_newest_blurb">Publicado ou atualizado na última semana.</string>
+    <string name="module_store_trending_nothing">Nada em alta ainda esta semana.</string>
+    <string name="module_store_view_rank">Ver ranking</string>
+    <string name="module_store_all">Todos os módulos</string>
+    <string name="module_store_favourites">Favoritos</string>
+    <string name="module_store_favourite">Salvar nos favoritos</string>
+    <string name="module_store_unfavourite">Remover dos favoritos</string>
+    <string name="module_store_favourite_failed">Não foi possível salvar. Verifique sua conexão e tente novamente.</string>
+    <string name="module_store_share">Compartilhar</string>
+    <string name="module_store_note">Nota</string>
+    <string name="module_store_ai_contains">Contém recursos gerados por IA</string>
+    <string name="module_store_ai_full">Totalmente gerado por IA</string>
+    <string name="module_store_open_discord">Abrir no Discord</string>
+    <string name="module_store_trend_up">Subiu esta semana</string>
+    <string name="module_store_trend_down">Desceu esta semana</string>
+
+    <string name="module_adds_crossmix">Mecanismo Crossmix</string>
+    <string name="module_bar_handle">Abrir as abas</string>
+    <string name="module_use_crossmix">O Crossmix e o editor de transições podem ouvir suas músicas com ele. Escolha-o em Mecanismo no Crossmix.</string>
+    <string name="module_page_empty_folders">Nenhuma pasta ainda</string>
+    <string name="module_page_empty_genres">Nenhum gênero ainda</string>
+    <string name="module_page_empty_imported">Nada importado ainda</string>
+    <string name="module_page_sort_own">Ordem padrão</string>
+    <string name="module_library_add_music">Adicionar músicas do celular</string>
+    <string name="module_library_import">Importar playlists</string>
+    <string name="module_library_folders">Pastas</string>
+    <string name="graph_split_all">Separar todos os cartões</string>
+    <string name="graph_fold_all">Recolher todos os cartões</string>
+    <plurals name="graph_effects_on">
+        <item quantity="one">%1$d efeito ativo</item>
+        <item quantity="other">%1$d efeitos ativos</item>
+    </plurals>
+    <string name="graph_port_fx">FX</string>
+    <string name="graph_port_quality">Q</string>
+    <string name="graph_output_picked">Escolhido por você</string>
+    <string name="graph_player">Player</string>
+    <string name="graph_speed_down">Mais devagar</string>
+    <string name="graph_speed_up">Mais rápido</string>
+    <string name="page_label_try_again">Tentar novamente</string>
+    <string name="page_label_top_songs">Mais ouvidas</string>
+    <string name="page_label_charts">Paradas</string>
+    <string name="page_search_close">Fechar pesquisa</string>
+    <string name="page_search_voice">Pesquisar por voz</string>
+    <string name="page_search_no_voice">Este celular não tem digitação por voz para pesquisar</string>
+    <string name="page_kind_song">Música</string>
+    <string name="look_sidebar_fold">Ocultar barra lateral</string>
 </resources>

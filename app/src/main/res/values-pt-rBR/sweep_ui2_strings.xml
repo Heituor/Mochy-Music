@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sweep2_shader_file_missing">%1$s não está no módulo</string>
+    <string name="sweep2_shader_file_too_big">%1$s é maior que %2$d KB</string>
+    <string name="sweep2_shader_error_prefix">%1$s: %2$s</string>
+    <string name="sweep2_shader_convert_failed">%1$s: não foi possível converter o shader para esta versão do Android</string>
+    <string name="sweep2_shader_nested_inputs">%1$s: entradas de shader aninhadas exigem Android 13</string>
+    <string name="sweep2_update_github_unreachable">Não foi possível acessar o GitHub</string>
+    <string name="sweep2_update_headline">Há uma atualização~!</string>
+    <string name="sweep2_changelog_empty">Sem registro de alterações para esta versão.</string>
+    <string name="sweep2_onboarding_open_failed">Não foi possível abrir esse arquivo.</string>
+    <string name="sweep2_onboarding_no_songs">Nenhuma música nesse arquivo.</string>
+    <string name="sweep2_onboarding_read_failed">Não foi possível ler esse arquivo. Verifique se é um backup .csv.</string>
+    <string name="sweep2_playlist_load_failed">Falha ao carregar a playlist</string>
+    <string name="sweep2_autoeq_db_unreachable">Não foi possível acessar o banco de dados AutoEq</string>
+    <string name="sweep2_autoeq_load_failed">Não foi possível carregar %1$s. Verifique sua conexão.</string>
+    <string name="sweep2_preview_unavailable">Prévia de áudio indisponível</string>
+    <string name="sweep2_preview_stream_failed">Não foi possível carregar o áudio da prévia</string>
+    <string name="sweep2_preview_timeout">A prévia demorou demais para carregar</string>
+    <string name="sweep2_preview_format_unavailable">O formato de áudio desta faixa não suporta prévia</string>
+    <string name="sweep2_preview_stopped">Prévia interrompida</string>
+    <string name="sweep2_unknown_song">Música desconhecida</string>
+    <string name="sweep2_import_reading_playlist">Lendo \"%1$s\" em %2$s</string>
+    <string name="sweep2_playlist_not_in_library">Essa playlist não está mais na sua biblioteca.</string>
+    <string name="sweep2_check_connection_retry">Verifique sua conexão e tente novamente.</string>
+</resources>

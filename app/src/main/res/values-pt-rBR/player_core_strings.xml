@@ -275,4 +275,7 @@
     <string name="pc_lyrics_reading_source">Pronúncia</string>
     <string name="pc_lyrics_reading_in_hangul">%1$s, em hangul</string>
     <string name="pc_lyrics_reading_note">A pronúncia é estimada automaticamente, então algumas palavras podem não corresponder à forma como são cantadas.</string>
+
+    <string name="pc_stat_source_loudness">Volume da fonte</string>
+    <string name="pc_stat_off">Desativado</string>
 </resources>

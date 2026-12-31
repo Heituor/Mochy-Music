@@ -11,4 +11,18 @@
     <string name="security_section_network">Rede</string>
     <string name="security_allow_http">Permitir HTTP</string>
     <string name="security_allow_http_desc">Permite que módulos usem HTTP sem criptografia para acessar um servidor neste celular, como um servidor no Termux, ou na sua rede doméstica e no Tailscale. O acesso à internet continua usando HTTPS, e um módulo neste celular só alcança a porta configurada para ele.</string>
+
+    <string name="security_section_modules">Módulos</string>
+    <string name="security_allow_unverified">Permitir módulos de script não confiáveis</string>
+    <string name="security_allow_unverified_off">Desativado por padrão. Bloqueia módulos ZIP com código que o Mochy não consegue verificar.</string>
+    <string name="security_allow_unverified_on">Ativado até você desligar. Cada instalação ainda exige aprovação.</string>
+    <string name="security_allow_unverified_until">Ativado até %1$s. Cada instalação ainda exige aprovação.</string>
+    <string name="unverified_sure_title">Tem certeza?</string>
+    <string name="module_isolated_warning">Um script não confiável pode compartilhar suas pesquisas, detalhes das músicas e configurações com os sites que você permitir. O Mochy executa o script em isolamento. Só continue se confiar no desenvolvedor.</string>
+    <string name="unverified_for_a_week">Por uma semana</string>
+    <string name="module_until_disabled">Até eu desativar</string>
+    <string name="warning_type_this">Digite: %1$s</string>
+    <string name="unverified_add_title">Este módulo executa código não confiável</string>
+    <string name="modules_blocked_not_signed_note">Para revisá-lo, abra Configurações → Segurança e privacidade → Permitir módulos de script não confiáveis. Depois adicione o ZIP novamente.</string>
+    <string name="modules_batch_unverified_alone">Adicione este separadamente; você precisará confirmar o risco primeiro.</string>
 </resources>

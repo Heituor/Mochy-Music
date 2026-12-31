@@ -135,4 +135,11 @@
     <string name="duplicates_removing">Removendo…</string>
     <plurals name="duplicates_remove"><item quantity="one">Remover %d música</item><item quantity="other">Remover %d músicas</item></plurals>
     <plurals name="duplicates_removed"><item quantity="one">%1$d duplicada removida de %2$s</item><item quantity="other">%1$d duplicadas removidas de %2$s</item></plurals>
+
+    <string name="search_category_users">Usuários do Mochy</string>
+    <string name="search_users_sign_in">Entre no Socials do Mochy para pesquisar usuários</string>
+    <string name="search_users_sign_in_action">Abrir Socials</string>
+    <string name="search_users_min_chars">Digite pelo menos 2 caracteres para pesquisar usuários do Mochy</string>
+    <string name="search_users_empty">Nenhum usuário do Mochy encontrado</string>
+    <string name="search_users_see_all">Ver todos</string>
 </resources>

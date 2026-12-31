@@ -15,4 +15,21 @@
     <string name="widget_np_lyrics_loading">Procurando letras…</string>
     <string name="widget_np_lyrics_not_synced">As letras desta música não estão sincronizadas</string>
     <string name="widget_np_time_zero">00:00</string>
+
+    <string name="widget_np_shuffle">Aleatório</string>
+    <string name="widget_config_title">Estilo do widget</string>
+    <string name="widget_config_style_lyrics">Letras</string>
+    <string name="widget_config_style_artwork">Estilo 1</string>
+    <string name="widget_config_style_artwork_s2">Estilo 2</string>
+    <string name="widget_config_style_artwork_s3">Estilo 3</string>
+    <string name="widget_config_style_turntable">Vitrola</string>
+    <string name="widget_np_brand">Mochy Music</string>
+    <string name="widget_config_style_artwork_4x2">Estilo 1</string>
+    <string name="widget_config_style_s2">Estilo 2</string>
+    <string name="widget_config_style_s3">Estilo 3</string>
+    <string name="widget_config_style_s4">Estilo 4</string>
+    <string name="widget_config_style_s5">Estilo 5</string>
+    <string name="widget_config_style_s6">Estilo 6</string>
+    <string name="widget_config_add_to_home">Adicionar à tela inicial</string>
+    <string name="widget_config_back">Voltar</string>
 </resources>

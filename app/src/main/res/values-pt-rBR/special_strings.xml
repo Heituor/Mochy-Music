@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_category_special">Especial</string>
+    <string name="special_offer_title">Deseja baixar o especial %1$s?</string>
+    <string name="special_offer_facts">%1$s · Até %2$s</string>
+    <string name="special_offer_download">Baixar</string>
+    <string name="special_offer_downloading">Baixando</string>
+    <string name="special_offer_retry">Tentar novamente</string>
+    <string name="special_offer_later">Agora não</string>
+    <string name="special_offer_never">Nunca</string>
+    <string name="special_failed_offline">Não foi possível baixar. Verifique sua conexão e tente novamente.</string>
+    <string name="special_failed_changed">Este arquivo não é o esperado pelo Mochy, então não foi instalado.</string>
+</resources>

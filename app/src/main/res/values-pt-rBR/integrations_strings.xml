@@ -115,4 +115,21 @@
     <string name="integration_used_in">Usado em</string>
     <string name="integration_what_syncs">O que é sincronizado</string>
     <string name="integration_module_subtitle">Conta, biblioteca e sincronização</string>
+
+    <string name="yt_account_free">conta gratuita</string>
+    <string name="yt_account_premium">conta premium</string>
+    <string name="yt_accounts_title">Contas</string>
+    <string name="yt_accounts_none">O YouTube não listou outras contas para este login.</string>
+    <string name="yt_accounts_switch_cd">Trocar de conta</string>
+    <string name="yt_accounts_current_cd">Conectado</string>
+    <string name="import_sync_warn_title">Aviso</string>
+    <string name="import_sync_warn_body">Você importou músicas de outras plataformas. Ao entrar, toda a sua biblioteca atual, incluindo essas importações, também será sincronizada com %1$s!</string>
+    <string name="import_sync_accept">Aceitar o risco</string>
+    <string name="import_sync_keep_out">Manter outras importações fora</string>
+    <string name="import_sync_keep_out_note">Mantê-las fora vai deixar sua biblioteca mais confusa, já que algumas músicas e curtidas ficarão apenas no Mochy.</string>
+    <string name="import_sync_sure_title">Tem certeza?</string>
+    <string name="import_sync_accept_body">Músicas, curtidas e playlists das suas outras importações serão sincronizadas com %1$s.</string>
+    <string name="import_sync_keep_out_body">Músicas, curtidas e playlists das suas outras importações ficam apenas no Mochy, o que pode deixar sua biblioteca mais confusa.</string>
+    <string name="import_sync_accept_phrase">concordo e aceito as importações</string>
+    <string name="import_sync_keep_out_phrase">concordo e aceito a confusão</string>
 </resources>

@@ -18,7 +18,7 @@
 
     <!-- Listening Time Card & Stats -->
     <string name="profile_total_listening_time">"Tempo total\nde reprodução"</string>
-    <string name="profile_view_stats">"Ver estatísticas  &gt;"</string>
+    <string name="profile_view_stats">"Ver estatísticas &gt;"</string>
     <string name="profile_unit_hour_short">h</string>
     <string name="profile_unit_minute_short">min</string>
 
@@ -65,4 +65,26 @@
     <string name="profile_your_playlists">Suas playlists</string>
     <string name="profile_top_artists">Artistas mais ouvidos</string>
     <string name="profile_top_artists_empty">Os artistas que você mais ouve aparecerão aqui.</string>
+
+    <string name="profile_card_usr">USR  #%1$s</string>
+    <string name="profile_section_what_to_do">O que você quer fazer?</string>
+    <string name="profile_section_mochy_stuff">coisas do mochy</string>
+    <string name="profile_listening_stats">Estatísticas</string>
+    <string name="profile_module_store">Loja de módulos</string>
+    <string name="profile_version_label">versão</string>
+    <string name="profile_join_bar_eyebrow">Vamos nos divertir!</string>
+    <string name="profile_join_bar_title">Entre no bar do mochy!</string>
+    <string name="profile_app_info_contributors">Info do app e colaboradores</string>
+    <string name="profile_support_project">Apoiar o\nprojeto</string>
+    <string name="profile_developer_playground">Espaço do\ndesenvolvedor</string>
+    <string name="profile_socials_eyebrow">ouvir juntos, compartilhar playlists</string>
+    <string name="profile_socials_title">Socials</string>
+    <string name="home_recommended_eyebrow">PARA VOCÊ</string>
+    <string name="home_recommended_for_you">Recomendado para você</string>
+    <string name="home_recommended_for_user">Recomendado para %1$s</string>
+    <string name="search_top_matches">Melhores correspondências</string>
+    <string name="search_recommended_songs">Músicas recomendadas</string>
+    <string name="search_recommended_for_you">Recomendado para você</string>
+    <string name="playback_queue_moods">Climas da fila</string>
+    <string name="playback_queue_moods_desc">Mostrar filtros de clima e descoberta em A seguir</string>
 </resources>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="msg_folder_access_lost">Não foi possível manter o acesso a essa pasta. Tente escolhê-la novamente.</string>
+    <string name="msg_folder_already_imported">Todas as músicas dessa pasta já estão na sua biblioteca</string>
+    <plurals name="msg_covers_restored">
+        <item quantity="one">%1$d capa restaurada</item>
+        <item quantity="other">%1$d capas restauradas</item>
+    </plurals>
+    <plurals name="msg_downloads_cancelled">
+        <item quantity="one">%1$d download cancelado</item>
+        <item quantity="other">%1$d downloads cancelados</item>
+    </plurals>
+    <plurals name="msg_removed_imported">
+        <item quantity="one">%1$d música importada removida</item>
+        <item quantity="other">%1$d músicas importadas removidas</item>
+    </plurals>
+    <plurals name="msg_undid_last_import">
+        <item quantity="one">Última importação desfeita: %1$d música removida</item>
+        <item quantity="other">Última importação desfeita: %1$d músicas removidas</item>
+    </plurals>
+    <string name="msg_no_import_to_undo">Não há nenhuma importação para desfazer</string>
+    <plurals name="msg_removed_imported_from">
+        <item quantity="one">%1$d música importada de %2$s removida</item>
+        <item quantity="other">%1$d músicas importadas de %2$s removidas</item>
+    </plurals>
+    <plurals name="msg_undid_last_local_import">
+        <item quantity="one">Última importação local desfeita: %1$d música removida</item>
+        <item quantity="other">Última importação local desfeita: %1$d músicas removidas</item>
+    </plurals>
+    <string name="msg_no_local_import_to_undo">Não há nenhuma importação local para desfazer</string>
+    <plurals name="msg_removed_local_songs">
+        <item quantity="one">%1$d música removida. O arquivo continua no seu celular.</item>
+        <item quantity="other">%1$d músicas removidas. Os arquivos continuam no seu celular.</item>
+    </plurals>
+    <plurals name="msg_radio_started_tracks">
+        <item quantity="one">Rádio de %1$s iniciada (%2$d faixa)</item>
+        <item quantity="other">Rádio de %1$s iniciada (%2$d faixas)</item>
+    </plurals>
+    <string name="msg_radio_started_artist">Rádio de %1$s iniciada (%2$s)</string>
+    <plurals name="msg_radio_started_songs">
+        <item quantity="one">Rádio de %1$s iniciada (%2$d música)</item>
+        <item quantity="other">Rádio de %1$s iniciada (%2$d músicas)</item>
+    </plurals>
+    <string name="msg_couldnt_load_from">Não foi possível carregar de %1$s.</string>
+    <string name="msg_couldnt_read_tracks">Não foi possível ler as faixas.</string>
+    <string name="msg_couldnt_read_playlist">Não foi possível ler a playlist.</string>
+    <string name="msg_couldnt_read_album">Não foi possível ler o álbum.</string>
+    <string name="msg_couldnt_read_link">Não foi possível ler esse link.</string>
+    <string name="msg_all_time_history_playlist">Histórico completo do %1$s</string>
+    <string name="msg_offline_history_sync">Off-line - a sincronização do histórico será retomada quando houver conexão.</string>
+    <string name="msg_syncing_all_time_history">Sincronizando histórico completo…</string>
+    <string name="msg_archiving_listening_history">Arquivando histórico de reprodução…</string>
+    <string name="msg_checking_liked_songs">Verificando músicas curtidas…</string>
+    <string name="msg_checking_playlists">Verificando playlists…</string>
+    <plurals name="msg_history_up_to_date">
+        <item quantity="one">O histórico completo está atualizado (%1$d reprodução arquivada).</item>
+        <item quantity="other">O histórico completo está atualizado (%1$d reproduções arquivadas).</item>
+    </plurals>
+    <plurals name="msg_history_added_listens">
+        <item quantity="one">%1$d nova reprodução adicionada (%2$d arquivadas no total).</item>
+        <item quantity="other">%1$d novas reproduções adicionadas (%2$d arquivadas no total).</item>
+    </plurals>
+    <string name="msg_history_sync_failed">Falha ao sincronizar o histórico.</string>
+    <string name="msg_syncing_service">Sincronizando %1$s…</string>
+    <string name="msg_sync_failed">Falha na sincronização.</string>
+    <plurals name="msg_summary_listens_archived">
+        <item quantity="one">%1$d nova reprodução arquivada</item>
+        <item quantity="other">%1$d novas reproduções arquivadas</item>
+    </plurals>
+    <plurals name="msg_summary_liked_songs_synced">
+        <item quantity="one">%1$d música curtida sincronizada</item>
+        <item quantity="other">%1$d músicas curtidas sincronizadas</item>
+    </plurals>
+    <plurals name="msg_summary_playlists_updated">
+        <item quantity="one">%1$d playlist atualizada</item>
+        <item quantity="other">%1$d playlists atualizadas</item>
+    </plurals>
+    <plurals name="msg_all_up_to_date">
+        <item quantity="one">Tudo está atualizado (%1$d reprodução arquivada).</item>
+        <item quantity="other">Tudo está atualizado (%1$d reproduções arquivadas).</item>
+    </plurals>
+    <string name="msg_syncing_history_progress">Sincronizando histórico (%1$d/%2$d)…</string>
+    <string name="msg_syncing_liked_songs_progress">Sincronizando músicas curtidas (%1$d/%2$d)…</string>
+    <string name="msg_syncing_playlist_progress">Sincronizando playlist %1$d/%2$d: %3$s…</string>
+    <string name="msg_yt_syncing">Sincronizando com o YouTube Music…</string>
+    <string name="msg_yt_syncing_history">Sincronizando histórico do YouTube…</string>
+    <string name="msg_yt_undoing_last_sync">Desfazendo a última sincronização…</string>
+    <string name="msg_yt_uploading_playlists">Enviando playlists para o YouTube Music…</string>
+    <string name="msg_yt_cleaning_duplicates">Limpando playlists duplicadas…</string>
+    <string name="msg_yt_clearing_synced">Limpando conteúdo sincronizado do YouTube…</string>
+    <string name="msg_yt_synced_library_history">Biblioteca, playlists e histórico do YouTube Music sincronizados.</string>
+    <plurals name="msg_yt_synced_with_plays">
+        <item quantity="one">Sincronizado. %1$d nova reprodução adicionada do histórico do YouTube.</item>
+        <item quantity="other">Sincronizado. %1$d novas reproduções adicionadas do histórico do YouTube.</item>
+    </plurals>
+    <string name="msg_yt_synced_likes_library_playlists">Curtidas, biblioteca e playlists sincronizadas.</string>
+    <string name="msg_yt_history_up_to_date">Seu histórico de reprodução já está atualizado.</string>
+    <plurals name="msg_yt_plays_copied">
+        <item quantity="one">%1$d nova reprodução copiada do YouTube Music.</item>
+        <item quantity="other">%1$d novas reproduções copiadas do YouTube Music.</item>
+    </plurals>
+    <string name="msg_yt_all_playlists_synced">Todas as playlists locais já estão sincronizadas com o YouTube Music.</string>
+    <string name="msg_yt_uploading_playlist_progress">Enviando \"%1$s\" (%2$d/%3$d)</string>
+    <plurals name="msg_yt_uploaded_playlists">
+        <item quantity="one">%1$d playlist enviada para o YouTube Music.</item>
+        <item quantity="other">%1$d playlists enviadas para o YouTube Music.</item>
+    </plurals>
+    <string name="msg_yt_upload_failed_suffix">Falha: %1$s.</string>
+    <string name="msg_yt_duplicates_checked">Playlists sincronizadas duplicadas verificadas e removidas.</string>
+    <string name="msg_yt_cleared_synced_content">Curtidas, itens da biblioteca e playlists sincronizados do YouTube removidos deste celular.</string>
+    <string name="msg_yt_sign_in_first">Entre no YouTube Music primeiro.</string>
+    <string name="msg_yt_offline_queued">Sem conexão com a internet. As alterações ficarão na fila até você ficar on-line novamente.</string>
+    <string name="msg_yt_something_wrong">Algo deu errado: %1$s</string>
+    <string name="msg_liking_songs_on_youtube">Curtindo músicas no YouTube</string>
+    <string name="msg_liked_songs_youtube_retry">Músicas curtidas (%1$d tentarão novamente na próxima sincronização)</string>
+    <string name="msg_adding_to_playlist_youtube">Adicionando a \"%1$s\" no YouTube</string>
+    <string name="msg_creating_playlist_youtube">Criando \"%1$s\" no YouTube</string>
+    <string name="msg_library_songs">Músicas da biblioteca</string>
+    <string name="msg_untitled_playlist">Playlist sem título</string>
+    <string name="msg_imports_as_liked_songs">Importa como Músicas curtidas</string>
+    <string name="msg_apple_library_songs_subtitle">Todas as músicas da sua biblioteca, em Biblioteca → Músicas</string>
+    <string name="msg_tidal_my_tracks">Minhas faixas</string>
+    <string name="msg_tidal_favorite_tracks">Suas faixas favoritas</string>
+    <string name="msg_tidal_saved_playlist">Playlist salva</string>
+</resources>

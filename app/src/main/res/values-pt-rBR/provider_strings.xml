@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_domains">Acesso à rede para %1$s</string>
+    <string name="module_key_change">A chave de assinatura mudou. Só continue se confiar na nova impressão digital.\n%1$s</string>
+    <string name="module_search_failed">Este provedor não conseguiu carregar os resultados.</string>
+    <string name="module_upgraded">Agora tocando %1$s de %2$s</string>
+    <string name="module_traffic">Atividade de rede recente</string>
+    <string name="module_traffic_empty">Nenhuma solicitação registrada nesta sessão</string>
+    <string name="module_support_title">Apoie %1$s</string>
+    <string name="module_support_visit">Visitar %1$s</string>
+    <string name="module_support_mute">Parar lembretes</string>
+    <string name="module_support_later">Talvez depois</string>
+    <string name="module_review_needed">Revise as novas permissões deste módulo antes de atualizar.</string>
+    <string name="module_auto_web">Aplicar atualizações aprovadas automaticamente</string>
+    <string name="module_network_permissions">Sites permitidos</string>
+    <string name="module_allow_host">Permitir acesso a %1$s?</string>
+    <string name="module_allow_host_detail">%1$s pode enviar suas pesquisas, detalhes das músicas e configurações do módulo para %2$s. Permita apenas sites que você reconhece. Você pode desativar isso aqui depois.</string>
+    <string name="module_approve_host">Permitir este site</string>
+    <string name="module_script_isolated">Executa em um processo isolado do Android. O acesso aos arquivos do Mochy e às bibliotecas nativas é bloqueado.</string>
+    <string name="module_script_cert">Certificado do autor\n%1$s</string>
+    <string name="module_no_network">Nenhum site aprovado. Você pode revisar as solicitações HTTPS bloqueadas na página do módulo.</string>
+    <string name="module_script_incompatible">Este ZIP não pode rodar em isolamento. Ele precisa de um ID de módulo exclusivo, nomes de sites exatos e código Android compatível, sem bibliotecas nativas ou efeitos de áudio.</string>
+    <string name="module_unsigned_hash">Arquivo não verificado · SHA-256\n%1$s</string>
+    <string name="module_identity_change">A chave de assinatura ou o arquivo não assinado mudou. Confira a impressão digital com o desenvolvedor antes de continuar.</string>
+    <string name="module_untrusted_detail">%1$s roda em isolamento. Ele pode compartilhar os dados que você digitar e detalhes sobre o que você ouve com os sites aprovados. Nunca digite sua senha do Mochy.</string>
+    <string name="module_continue">Continuar</string>
+    <string name="module_accept_risk">aceito o risco</string>
+    <string name="module_allow_scripts">permitir scripts</string>
+    <string name="module_grant_week">Permitir scripts não confiáveis por uma semana? Depois disso, o Mochy para de executá-los até você permitir novamente.</string>
+    <string name="module_grant_ongoing">Permitir scripts não confiáveis até você desativar isso em Segurança e privacidade? Scripts aprovados anteriormente poderão rodar novamente.</string>
+    <string name="module_kind">Tipo de módulo</string>
+    <string name="module_requested_access">Sites solicitados</string>
+    <string name="module_more_hosts">+ %1$d mais</string>
+    <string name="module_review_add">Deseja adicionar este módulo?</string>
+    <string name="module_review_update">Atualizar este módulo?</string>
+</resources>

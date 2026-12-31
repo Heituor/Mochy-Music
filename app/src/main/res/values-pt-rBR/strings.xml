@@ -9,9 +9,6 @@
     <string name="playlists">Playlists</string>
 
     <!-- Top bar -->
-    <plurals name="n_selected">
-        <item quantity="other">%d selecionados</item>
-    </plurals>
 
     <!-- Home -->
     <string name="history">Histórico</string>
@@ -505,4 +502,12 @@
     <string name="mixit_clear_all">Redefinir todas as %1$d transições personalizadas</string>
     <string name="mixit_clear_all_confirm">Toque novamente para redefinir todas as %1$d transições personalizadas</string>
     <string name="mixit_need_two_songs">Adicione pelo menos 2 músicas para personalizar as transições</string>
+
+    <string name="song_selection_failed">Não foi possível adicionar essas músicas. Tente novamente.</string>
+    <string name="song_drop_title">Adicionar a %1$s</string>
+    <string name="song_drop_add">Adicionar</string>
+    <string name="song_carry_adding">+%1$d</string>
+    <string name="sort_by_track_duration">Duração</string>
+    <string name="error_stream_unavailable_song_title">Não foi possível tocar “%1$s”</string>
+    <string name="settings_section_streaming">Resolvedor de links de streaming</string>
 </resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_hero_rewrap_title">Seu rewrap anual chegou</string>
+    <string name="ui_hero_summon_speed_dial">Abrir acesso rápido</string>
+    <string name="ui_search_history">Encontre algo que você tocou</string>
+    <string name="ui_search_in">Pesquisar em %1$s</string>
+    <plurals name="ui_items_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d itens</item>
+    </plurals>
+    <string name="ui_local_playlist">Playlist local</string>
+    <string name="ui_account_guest">Convidado</string>
+    <string name="ui_library_shelf_local">Local</string>
+    <string name="ui_library_shelf_cached">Em cache</string>
+    <string name="ui_library_shelf_downloaded">Baixadas</string>
+    <string name="ui_local_liked_songs">Músicas curtidas locais</string>
+    <string name="ui_cached_liked_songs">Músicas curtidas em cache</string>
+    <string name="ui_recently_added">Adicionadas recentemente</string>
+    <string name="ui_import_order">Ordem de importação</string>
+    <string name="ui_search_cached_songs">Pesquisar músicas em cache</string>
+    <string name="ui_search_top_songs">Pesquisar suas músicas mais ouvidas</string>
+    <string name="ui_layout_grid">Grade</string>
+    <string name="ui_layout_list">Lista</string>
+    <string name="ui_in_this_playlist">Nesta playlist · %1$s</string>
+    <string name="ui_discord_placeholder_example">{name} de {artist} no álbum {album}</string>
+    <string name="ui_service_rotation_title">Sua rotação no %1$s</string>
+    <string name="ui_service_favorites_title">Favoritos de todos os tempos no %1$s</string>
+    <string name="ui_time_mornings">manhãs</string>
+    <string name="ui_time_afternoons">tardes</string>
+    <string name="ui_time_evenings">inícios de noite</string>
+    <string name="ui_time_nights">noites</string>
+</resources>

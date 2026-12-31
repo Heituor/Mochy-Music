@@ -28,4 +28,6 @@
     <string name="xmix_effect_reverb">Reverberação intensa</string>
     <string name="xmix_effect_filter">Variação de filtro</string>
     <string name="xmix_test_title">Testar nesta música</string>
+
+    <string name="transition_gapless">Reprodução contínua sem crossfade</string>
 </resources>

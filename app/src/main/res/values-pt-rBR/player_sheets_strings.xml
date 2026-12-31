@@ -66,12 +66,12 @@
     <string name="ps_lang_ka">Georgiano</string>
     <string name="ps_lang_de">Alemão</string>
     <string name="ps_lang_el">Grego</string>
-    <string name="ps_lang_gu">Gujarati</string>
+    <string name="ps_lang_gu">Guzerate</string>
     <string name="ps_lang_ht">Crioulo haitiano</string>
     <string name="ps_lang_ha">Hauçá</string>
     <string name="ps_lang_haw">Havaiano</string>
     <string name="ps_lang_iw">Hebraico</string>
-    <string name="ps_lang_hi">Hindi</string>
+    <string name="ps_lang_hi">Híndi</string>
     <string name="ps_lang_hmn">Hmong</string>
     <string name="ps_lang_hu">Húngaro</string>
     <string name="ps_lang_is">Islandês</string>
@@ -134,7 +134,7 @@
     <string name="ps_lang_uz">Uzbeque</string>
     <string name="ps_lang_vi">Vietnamita</string>
     <string name="ps_lang_cy">Galês</string>
-    <string name="ps_lang_xh">Xhosa</string>
+    <string name="ps_lang_xh">Xosa</string>
     <string name="ps_lang_yi">Iídiche</string>
     <string name="ps_lang_yo">Iorubá</string>
     <string name="ps_lang_zu">Zulu</string>
@@ -258,8 +258,6 @@ de fim</string>
     <string name="ps_cover_disc_name">Nome do disco</string>
     <string name="ps_cover_disc_name_desc">Impresso no prato</string>
     <string name="ps_cover_disc_name_placeholder">Deixe vazio para ocultar</string>
-    <string name="ps_cover_zoom">Zoom da capa</string>
-    <string name="ps_cover_zoom_desc">Deslize para a esquerda para ver a capa inteira</string>
     <string name="ps_ipod_title">O iPod</string>
     <string name="ps_ipod_body">Corpo</string>
     <string name="ps_ipod_click_wheel">Roda clicável</string>
@@ -363,4 +361,21 @@ de fim</string>
     <string name="ps_translate_mode_romanized">Romanização (letras latinas)</string>
     <string name="ps_translate_wishes">Instruções para a IA</string>
     <string name="ps_translate_wishes_hint">Por exemplo: tom informal, manter o ritmo da letra, não traduzir nomes</string>
+
+    <string name="ps_studio_lock_screen">Tela de bloqueio</string>
+    <string name="ps_lock_off_title">Desativado</string>
+    <string name="ps_lock_off_desc">Usar a tela de bloqueio padrão do seu celular</string>
+    <string name="ps_lock_exit">Sair</string>
+    <string name="ps_lock_allow_bg">Permitir sobre a tela de bloqueio</string>
+    <string name="ps_lock_mode_player">Estilos do player</string>
+    <string name="ps_lock_mode_lock">Estilos da tela de bloqueio</string>
+    <string name="ps_lock_always_on">Sempre ativa</string>
+    <string name="ps_lock_always_on_desc">Mantém a tela ligada enquanto o player da tela de bloqueio estiver visível</string>
+    <string name="ps_lock_module_options">Opções do estilo</string>
+    <string name="ps_lock_module_options_desc">Personalize este estilo de tela de bloqueio</string>
+
+    <string name="ps_cover_mode">Modo</string>
+    <string name="ps_cover_mode_adaptive">Adaptativo</string>
+    <string name="ps_cover_mode_full">Sempre cheia</string>
+    <string name="ps_cover_pull">Arraste para descer a capa</string>
 </resources>

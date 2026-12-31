@@ -147,4 +147,49 @@
     <string name="lib_transfer_failed_unavailable">O streaming expirou ou está indisponível</string>
     <string name="lib_transfer_failed_storage">Espaço de armazenamento insuficiente</string>
     <string name="lib_transfer_failed_unplugged">Os downloads estão desconectados no Gerenciador de apps</string>
+
+    <string name="lib_count_downloaded">%1$s baixadas</string>
+    <string name="lib_downloaded_liked">Músicas curtidas baixadas</string>
+    <string name="lib_albums_downloaded_subtitle">Álbuns com músicas que você baixou.</string>
+    <string name="lib_artists_downloaded_subtitle">Artistas com músicas que você baixou.</string>
+    <string name="lib_playlists_downloaded_subtitle">Playlists com músicas que você baixou.</string>
+    <string name="library_tab_offline">Off-line</string>
+    <string name="library_offline_search">Pesquisar músicas off-line</string>
+    <string name="lib_local_your_folders">Suas pastas</string>
+    <string name="lib_local_add_folder">Adicionar pasta</string>
+    <string name="lib_local_view_tree">Árvore</string>
+    <string name="lib_local_view_every">Todas as pastas</string>
+    <string name="lib_local_view_label">Mostrar pastas como</string>
+    <string name="lib_local_open_folder">Abrir %1$s</string>
+    <string name="menu_go_to_folder">Ir para a pasta</string>
+    <string name="lib_move_to_local">Mover para Local</string>
+    <plurals name="lib_moved_to_local">
+        <item quantity="one">%d música movida para Local</item>
+        <item quantity="other">%d músicas movidas para Local</item>
+    </plurals>
+    <string name="lib_local_manage_folders">Gerenciar pastas</string>
+    <string name="lib_folder_phone">Celular</string>
+    <string name="lib_folder_sd_card">Cartão SD</string>
+    <string name="lib_folder_other_files">Outros arquivos</string>
+    <string name="lib_folder_folders">Pastas</string>
+    <string name="lib_folder_search">Pesquisar em %1$s</string>
+    <string name="lib_folder_subtitle">%1$s · %2$s</string>
+    <plurals name="lib_folder_count">
+        <item quantity="one">%d pasta</item>
+        <item quantity="other">%d pastas</item>
+    </plurals>
+    <plurals name="lib_folder_song_count">
+        <item quantity="one">%d música</item>
+        <item quantity="other">%d músicas</item>
+    </plurals>
+    <string name="lib_folder_add_to_queue">Adicionar a pasta à fila</string>
+    <string name="lib_format_khz">%1$s kHz</string>
+    <string name="lib_format_kbps">%1$d kbps</string>
+    <string name="lib_folder_queued">%1$s adicionada à fila</string>
+    <string name="lib_offline_just_downloaded">Baixadas recentemente</string>
+    <string name="lib_offline_empty">Nada salvo para ouvir off-line ainda</string>
+    <string name="music_folders_title">Pastas de música</string>
+    <string name="music_folders_scan_here">Verificar aqui</string>
+    <string name="music_folders_options">Pastas</string>
+    <string name="music_folders_whole_phone">Procurar no celular inteiro</string>
 </resources>
